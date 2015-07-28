@@ -1,4 +1,4 @@
-To run ImageListView on Mono, Windows Imaging Component support needs to be disabled. See [this wiki page](WICSupport.md) for more information.
+To run ImageListView on Mono, Windows Imaging Component support needs to be disabled. See [this wiki page](https://github.com/oozcitak/imagelistview/wiki/WICSupport) for more information.
 
 ImageListView was tested on Mono 2.6.1. The control is almost feature complete on Mono with two exceptions:
 
