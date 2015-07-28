@@ -2,13 +2,13 @@
 
 # Introduction #
 
-The look of ImageListView can be customized with renderers. You can either use one of the built-in custom renderers below, or write your own custom renderer by deriving from ImageListViewRenderer.
+The look of ImageListView can be customized with renderers. You can either use one of the built-in custom renderers below, or write your own custom renderer by deriving from `ImageListViewRenderer`.
 
 # Custom renderers #
 
 ## Built-in custom renderers ##
 
-You can find these renderers in the source code and the latest binaries. To use a built-in custom renderer, use the ImageListView.SetRenderer method as below:
+You can find these renderers in the source code and the latest binaries. To use a built-in custom renderer, use the `ImageListView.SetRenderer` method as below:
 
 ```
 myImageListView.SetRenderer(new ImageListViewRenderers.XPRenderer());
@@ -64,11 +64,11 @@ _Noir renderer in action._
 
 ### PanelRenderer ###
 
-This renderer is obsolete and is no longer included in the source code. The new Pane view mode provides the functionality of PanelRenderer.
+This renderer is obsolete and is no longer included in the source code. The new Pane view mode provides the functionality of `PanelRenderer`.
 
 ## Writing a Custom Renderer ##
 
-In order to write a custom renderer, derive from ImageListViewRenderer and override the virtual functions:
+In order to write a custom renderer, derive from `ImageListViewRenderer` and override the virtual functions:
 
 ```
 public MyCustomRenderer : ImageListView.ImageListViewRenderer
@@ -79,11 +79,11 @@ public MyCustomRenderer : ImageListView.ImageListViewRenderer
 
 ### Virtual Functions ###
 
-The base renderer class ImageListViewRenderer exposes the following virtual functions.
+The base renderer class `ImageListViewRenderer` exposes the following virtual functions.
 
 #### InitializeGraphics ####
 
-InitializeGraphics performs one time initialization of the Graphics used to draw the control.
+`InitializeGraphics` performs one time initialization of the Graphics used to draw the control.
 
 ```
 public virtual void InitializeGraphics(Graphics g)
@@ -109,7 +109,7 @@ public virtual int MeasureColumnHeaderHeight()
 
 #### MeasureItem ####
 
-Returns the item size for the given view mode. The view mode passed to the function may be different from the actual view mode of the control.
+Returns the item size for the given view mode. The view mode passed to the function may be different from the current view mode of the control.
 
 ```
 public virtual Size MeasureItem(View view)
@@ -129,7 +129,7 @@ public virtual Size MeasureItem(View view)
 
 #### DrawBackground ####
 
-Draws the background of the control. The base class clears the background with the background color and draws the Control.BackgroundImage (if any).
+Draws the background of the control. The base class clears the background with the background color and draws the background image, if any.
 
 ```
 public virtual void DrawBackground(Graphics g, Rectangle bounds)
@@ -153,7 +153,7 @@ public virtual void DrawSelectionRectangle(Graphics g, Rectangle selection)
 
 #### DrawItem ####
 
-Draws an ImageListViewItem on the given graphics. The item state passed to the function may be different from the actual item state.
+Draws an `ImageListViewItem` on the given graphics. The item state passed to the function may be different from the actual item state.
 
 ```
 public virtual void DrawItem(Graphics g, ImageListViewItem item, ItemState state, Rectangle bounds)
@@ -213,7 +213,7 @@ public virtual void DrawGalleryImage(Graphics g, ImageListViewItem item, Image i
 
 #### DrawPane ####
 
-Draws the left pane in Pane view mode. The base class draws the preview image and image metadata.
+Draws the left pane in pane view mode. The base class draws the preview image and image metadata.
 
 ```
 public virtual void DrawPane(Graphics g, ImageListViewItem item, Image image, Rectangle bounds)
@@ -265,30 +265,30 @@ public virtual void Dispose()
 
 ### Properties ###
 
-ImageListViewRenderer also exposes the following public properties:
+`ImageListViewRenderer` also exposes the following public properties:
 
 #### ColumnHeaderBounds ####
 
-Returns the extents of the column header area as a Rectangle.
+Returns the extents of the column header area.
 
 #### ItemAreaBounds ####
 
-Returns the extents of the item area as a Rectangle.
+Returns the extents of the item area.
 
 #### ImageListView ####
 
-Returns the instance of the ImageListView owning the renderer.
+Returns the instance of the `ImageListView` owning the renderer.
 
 #### Clip ####
 
-When set to `true`, Graphics are not clipped when drawing elements. ZoomingRenderer uses this to render mouse-over items outside their bounding boxes. Defaults to `false`.
+When set to `true`, Graphics are not clipped when drawing elements. `ZoomingRenderer` uses this to render mouse-over items outside their bounding boxes. Defaults to `false`.
 
 #### ItemDrawOrder ####
 
 Used to set a particular draw order. Possible values are:
 
   * `ItemIndex`: Draw order is determined by item insertion index. (Default)
-  * `ZOrder`: Draw order is determined by the ZOrder properties of items.
+  * `ZOrder`: Draw order is determined by the `ZOrder` properties of items.
   * `NormalSelectedHovered`: Normal (neither selected nor hovered) items are drawn first, followed by selected items and hovered items.
   * `NormalHoveredSelected`: Normal items are drawn first, followed by hovered items and selected items.
   * `SelectedNormalHovered`: Selected items are drawn first, followed by normal items and hovered items.
