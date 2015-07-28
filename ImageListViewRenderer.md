@@ -16,13 +16,13 @@ myImageListView.SetRenderer(new ImageListViewRenderers.XPRenderer());
 
 ### DefaultRenderer ###
 
-![https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.default.jpg](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.default.jpg)
+![DefaultRenderer](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.default.jpg)
 
 _The default renderer in action. Item states from left-to-right: selected, focused, mouse over._
 
 ### XPRenderer ###
 
-![https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.xp.jpg](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.xp.jpg)
+![XPRenderer](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.xp.jpg)
 
 _A renderer mimicking the Windows XP look. Item states from left-to-right: selected, focused._
 
@@ -36,7 +36,7 @@ You can set the size of the description area in the constructor.
 myImageListView.SetRenderer(new ImageListViewRenderers.TilesRenderer(180));
 ```
 
-![https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.tiles.jpg](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.tiles.jpg)
+![TilesRenderer](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.tiles.jpg)
 
 _Tiles renderer displays items with more details. Item states from top-to-bottom: selected, focused, mouse over._
 
@@ -50,15 +50,15 @@ You can set the zoom factor in the constructor.
 myImageListView.SetRenderer(new ImageListViewRenderers.ZoomingRenderer(0.5f));
 ```
 
-![https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.zooming.jpg](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.zooming.jpg)
+![ZoomingRenderer](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.zooming.jpg)
 
 _Zooming renderer displays large items on mouse over._
 
 ### NoirRenderer ###
 
-Displays the control with a dark-theme.
+Displays the control with a dark theme.
 
-![https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.noir.jpg](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.noir.jpg)
+![NoirRenderer](https://raw.githubusercontent.com/oozcitak/imagelistview/wiki/ImageListViewRenderer.noir.jpg)
 
 _Noir renderer in action._
 
