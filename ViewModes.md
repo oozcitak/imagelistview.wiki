@@ -2,7 +2,7 @@
 
 # View Modes #
 
-`ImageListView` can display image thumbnails in the following view modes:
+ImageListView can display image thumbnails in the following view modes:
 
 ## Thumbnails ##
 
