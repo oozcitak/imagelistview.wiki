@@ -103,7 +103,7 @@ Returns the height of column headers. The base class returns the pixel height of
 public virtual int MeasureColumnHeaderHeight()
 {
     // Add 4 pixel padding to the base font height.
-    return mImageListView.HeaderFont.Height + 8;
+    return ImageListView.HeaderFont.Height + 8;
 }
 ```
 
@@ -168,7 +168,7 @@ public virtual void DrawItem(Graphics g, ImageListViewItem item, ItemState state
     else if (ImageListViewItem.View == View.Details)
     {
         // Revert to base class
-        base.MeasureItem(view)
+        base.DrawItem(g, item, state, bounds)
     }
 }
 ```
@@ -242,9 +242,9 @@ Used to affect the size of the item display area before the layout is calculated
 public virtual void OnLayout(LayoutEventArgs e)
 {
     // Add a 10 pixel margin to the 
-	// left of the item display area
-	e.ItemAreaBounds.X += 10;
-	e.ItemAreaBounds.Width -= 10;
+    // left of the item display area
+    e.ItemAreaBounds.X += 10;
+    e.ItemAreaBounds.Width -= 10;
 }
 ```
 
@@ -277,7 +277,7 @@ Returns the extents of the item area.
 
 #### ImageListView ####
 
-Returns the instance of the `ImageListView` owning the renderer.
+Returns the instance of the `ImageListView` control owning the renderer.
 
 #### Clip ####
 
