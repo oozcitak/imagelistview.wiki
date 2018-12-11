@@ -27,3 +27,11 @@ In this mode, a large preview image and image metadata is displayed in the left 
 In this mode, columns with image details are shown. Thumbnail images are not displayed. The view can be scrolled vertically.
 
 ![Details View Mode](https://github.com/oozcitak/imagelistview/blob/wiki/ImageListView.details.jpg)
+
+## HorizontalStrip ##
+
+A single row of thumbnails are displayed at the top of the control. The view can be scrolled horizontally.
+
+## VerticalStrip ##
+
+A single column of thumbnails are displayed aligned to the left of the control. The view can be scrolled vertically.
